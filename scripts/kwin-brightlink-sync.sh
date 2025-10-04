@@ -37,7 +37,7 @@ fi
 target_b="$(clamp "$target_b" "$MIN_BRIGHTNESS" "$MAX_BRIGHTNESS")"
 $VERBOSE && echo "Night Light: $enabled  Temp: ${current_k}K  → Brightness: ${target_b}%"
 
-outputs=($(kscreen_doctor_plain | awk '/^Output:/ {print $3}' | grep -v '^HDMI'))
+outputs=($(kscreen_doctor_plain | awk '/^Output:/ {print $3}'))
 for out in "${outputs[@]}"; do
   $VERBOSE && echo "Setting $out → ${target_b}%"
   kscreen-doctor "output.${out}.brightness.${target_b}" >/dev/null 2>&1 || echo "⚠️ Failed to set brightness for $out"
