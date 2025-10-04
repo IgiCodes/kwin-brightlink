@@ -3,6 +3,8 @@ set -euo pipefail
 
 REPO="https://github.com/IgiCodes/kwin-brightlink.git"
 TMP_DIR="$(mktemp -d)"
+BIN_DIR="$HOME/.local/bin/kwin-brightlink"
+SYSTEMD_DIR="$HOME/.config/systemd/user"
 
 echo "🌙 Installing kwin-brightlink..."
 echo "→ Cloning repository..."
@@ -15,10 +17,10 @@ if command -v make >/dev/null 2>&1; then
     make install
 else
     echo "⚠️  'make' not found — performing manual install..."
-    mkdir -p "$HOME/.local/bin" "$HOME/.config/systemd/user"
-    cp scripts/kwin-brightlink-*.sh "$HOME/.local/bin/"
-    chmod +x "$HOME/.local/bin/kwin-brightlink-"*.sh
-    cp systemd/kwin-brightlink-*.service "$HOME/.config/systemd/user/"
+    mkdir -p "$BIN_DIR" "$SYSTEMD_DIR"
+    cp scripts/kwin-brightlink-*.sh "$BIN_DIR/"
+    chmod +x "$BIN_DIR/kwin-brightlink-"*.sh
+    cp systemd/kwin-brightlink-*.service "$SYSTEMD_DIR/"
     systemctl --user daemon-reload
     systemctl --user enable --now kwin-brightlink-listener.service
     echo "✅ kwin-brightlink installed and running."

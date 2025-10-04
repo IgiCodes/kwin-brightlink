@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -Eeuo pipefail
 
-SYNC_SCRIPT="$HOME/.local/bin/kwin-brightlink-sync.sh"
+SYNC_SCRIPT="$HOME/.local/bin/kwin-brightlink/kwin-brightlink-sync.sh"
 DEBOUNCE_FILE="/tmp/kwin-brightlink-last-run"
 DEBOUNCE_INTERVAL=3
 

@@ -1,5 +1,5 @@
 PREFIX ?= $(HOME)/.local
-BIN_DIR = $(PREFIX)/bin
+BIN_DIR = $(PREFIX)/bin/kwin-brightlink
 SYSTEMD_DIR = $(HOME)/.config/systemd/user
 
 install:
