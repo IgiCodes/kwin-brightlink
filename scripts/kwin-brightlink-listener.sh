@@ -17,6 +17,6 @@ dbus-monitor "type='signal',interface='org.freedesktop.DBus.Properties',member='
       fi
       touch "$DEBOUNCE_FILE"
       echo "[kwin-brightlink] Night Light change detected → syncing..."
-      systemd-run --user --quiet "$SYNC_SCRIPT"
+      systemd-run --user --quiet --unit=kwin-brightlink-sync "$SYNC_SCRIPT"
     fi
   done
