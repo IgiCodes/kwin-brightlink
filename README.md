@@ -1,5 +1,12 @@
 # kwin-brightlink
 
+<p align="center">
+  <img src="https://img.shields.io/github/license/IgiCodes/kwin-brightlink?style=for-the-badge" alt="License: GPL-3.0">
+  <img src="https://img.shields.io/github/v/release/IgiCodes/kwin-brightlink?style=for-the-badge&include_prereleases" alt="GitHub release (latest)">
+  <img src="https://img.shields.io/github/last-commit/IgiCodes/kwin-brightlink?style=for-the-badge" alt="Last Commit">
+  <img src="https://img.shields.io/github/issues/IgiCodes/kwin-brightlink?style=for-the-badge" alt="Issues">
+</p>
+
 Sync your monitor **hardware brightness** with KDE [**Night Light**](https://wiki.archlinux.org/title/KDE#:~:text=Night%20Light) on Plasma/Wayland.
 Uses `kscreen-doctor` to set brightness via KScreen (DDC/CI under the hood) and listens for
 Night Light changes over D-Bus to apply smooth, time-of-day-aware brightness.
