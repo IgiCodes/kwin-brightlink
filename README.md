@@ -13,6 +13,12 @@ Night Light changes over D-Bus to apply smooth, time-of-day-aware brightness.
 
 > Tested on Fedora + Plasma (Wayland). No compositor hacks, no XRandR fakery.
 
+## 🚀 Quick Install
+
+```bash
+bash <(curl -fsSL https://raw.githubusercontent.com/IgiCodes/kwin-brightlink/main/install.sh)
+```
+
 ---
 
 ## Features
@@ -59,7 +65,7 @@ command -v qdbus
 
 ---
 
-## Install
+## 🛠️ Advanced Installation
 
 ### Option A: Makefile (recommended)
 
