@@ -1,0 +1,11 @@
+[Unit]
+Description=Watch KDE Night Light changes and trigger kwin-brightlink-sync
+
+[Service]
+ExecStartPre=%h/.local/bin/kwin-brightlink-sync.sh
+ExecStart=%h/.local/bin/kwin-brightlink-listener.sh
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=default.target
